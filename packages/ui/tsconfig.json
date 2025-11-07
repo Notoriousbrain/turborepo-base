@@ -1,0 +1,11 @@
+{
+  "extends": "@company/typescript-config/react-library.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@company/ui/*": ["./src/*"]
+    }
+  },
+  "include": ["."],
+  "exclude": ["dist"]
+}

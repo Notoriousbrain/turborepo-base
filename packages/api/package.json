@@ -1,0 +1,19 @@
+{
+  "name": "@company/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@company/db": "workspace:*",
+    "@company/env": "workspace:*",
+    "@company/auth": "workspace:*",
+    "@trpc/server": "catalog:",
+    "zod": "catalog:",
+    "superjson": "catalog:",
+    "hono": "catalog:",
+    "@hono/node-server": "catalog:"
+  }
+}

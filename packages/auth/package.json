@@ -1,0 +1,17 @@
+{
+  "name": "@company/auth",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": "./src/auth.ts"
+  },
+  "dependencies": {
+    "@company/db": "workspace:*",
+    "@company/env": "workspace:*",
+    "drizzle-orm": "catalog:",
+    "better-auth": "catalog:",
+    "server-only": "catalog:"
+  }
+}
